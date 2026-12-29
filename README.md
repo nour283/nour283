@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1200&center=true&vCenter=true&width=520&lines=Hi,+I'm+Nourhan+Mohamed;Flutter+Developer;Clean+Architecture+%7C+Bloc+%7C+Provider;Building+cross-platform+mobile+apps" alt="Hi, I'm Nourhan Mohamed, Flutter Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1200&center=true&vCenter=true&width=520&lines=Hi,+I'm+Nourhan+Mohamed;Flutter+Developer;Clean+Architecture+%7C+Bloc+%7C+Provider;Apps+live+on+Google+Play+%26+App+Store" alt="Hi, I'm Nourhan Mohamed, Flutter Developer" />
 </h1>
 
 <div align="center">
@@ -13,7 +13,9 @@
 **Flutter Developer** with 1.5+ years of experience building cross-platform mobile apps.
 I work with **Clean Architecture**, **Bloc/Cubit** and **Provider** for state management, REST API integration, and responsive UI.
 
-Computer Science graduate from **Suez Canal University** (2025), based in Egypt. I have shipped apps for e-learning, restaurant point-of-sale, trip booking, and food ordering.
+I built the Flutter apps for **PARK**, a ride-hailing service live on **Google Play** and the **App Store**. I have also built apps for e-learning, restaurant point-of-sale, trip booking, and food ordering.
+
+Computer Science graduate from **Suez Canal University** (2025), based in Egypt.
 
 > [!TIP]
 > Open to Flutter roles and freelance projects.
@@ -68,6 +70,22 @@ Computer Science graduate from **Suez Canal University** (2025), based in Egypt.
   <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
   <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps" />
 </p>
+
+---
+
+### 📱 Live on the Stores
+
+<div align="center">
+
+**PARK (بارك)** is a ride-hailing service with two apps: one for riders and one for captains (drivers).<br/>
+I worked on it as the **Flutter developer**. The source code is private.
+
+| App | For | Download |
+|---|---|---|
+| **PARK - بارك** | Riders | <a href="https://play.google.com/store/apps/details?id=com.park.user"><img src="https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" height="30" alt="Get PARK on Google Play" /></a> <a href="https://apps.apple.com/eg/app/park-rider/id6835107174"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" height="30" alt="Get PARK on the App Store" /></a> |
+| **Park Captain - بارك كابتن** | Captains | <a href="https://play.google.com/store/apps/details?id=com.park.captain"><img src="https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" height="30" alt="Get Park Captain on Google Play" /></a> |
+
+</div>
 
 ---
 
