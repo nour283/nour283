@@ -13,7 +13,7 @@
 **Flutter Developer** with 1.5+ years of experience building cross-platform mobile apps.
 I work with **Clean Architecture**, **Bloc/Cubit** and **Provider** for state management, REST API integration, and responsive UI.
 
-I built the Flutter apps for **PARK**, a ride-hailing service live on **Google Play** and the **App Store**. I have also built apps for e-learning, restaurant point-of-sale, trip booking, and food ordering.
+I am part of the Flutter team behind **PARK**, a ride-hailing service live on **Google Play** and the **App Store**. I have also built apps for e-learning, restaurant point-of-sale, trip booking, and food ordering.
 
 Computer Science graduate from **Suez Canal University** (2025), based in Egypt.
 
@@ -78,7 +78,7 @@ Computer Science graduate from **Suez Canal University** (2025), based in Egypt.
 <div align="center">
 
 **PARK (بارك)** is a ride-hailing service with two apps: one for riders and one for captains (drivers).<br/>
-I worked on it as the **Flutter developer**. The source code is private.
+I work on both apps as a **Flutter developer** on the mobile team. The source code is private.
 
 | App | For | Download |
 |---|---|---|
