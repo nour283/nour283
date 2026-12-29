@@ -10,7 +10,7 @@
 
 ### 🌟 About Me
 
-**Flutter Developer** with 1.5+ years of experience building cross-platform mobile apps.
+**Flutter Developer** with 2+ years of experience building cross-platform mobile apps.
 I work with **Clean Architecture**, **Bloc/Cubit** and **Provider** for state management, REST API integration, and responsive UI.
 
 I am part of the Flutter team behind **PARK**, a ride-hailing service live on **Google Play** and the **App Store**. I have also built apps for e-learning, restaurant point-of-sale, trip booking, and food ordering.
